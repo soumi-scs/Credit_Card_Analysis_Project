@@ -1,12 +1,12 @@
- 💳 Credit Card Financial Weekly Dashboard | Power BI & SQL
+ **💳 Credit Card Financial Weekly Dashboard | Power BI & SQL**
 
-📌 Project Overview
+**📌 Project Overview**
 
 The Credit Card Financial Weekly Dashboard is an interactive data analytics project developed using Microsoft Power BI and MySQL. The objective is to analyze credit card customer and transaction data, monitor key performance indicators (KPIs), and identify weekly and year-to-date (YTD) business trends.
 
 The dashboard provides meaningful insights into revenue, transactions, customer demographics, credit card categories, and customer activation and delinquency rates to support data-driven decision-making.
 
-🎯 Project Objectives
+**🎯 Project Objectives**
 
 Analyze credit card customer and transaction data.
 
@@ -20,7 +20,7 @@ Compare current-week and previous-week performance.
 
 Build interactive dashboards for business insights.
 
-🛠️ Tools & Technologies
+**🛠️ Tools & Technologies**
 
 MySQL: Database creation, data storage, and SQL queries.
 
@@ -32,7 +32,7 @@ DAX: Calculated columns, measures, and KPI calculations.
 
 Microsoft Excel / CSV: Initial data preparation and data import.
 
-📂 Project Workflow
+**📂 Project Workflow**
 
 1. Data Preparation
 
@@ -75,7 +75,7 @@ The overall customer activation rate was 57.5%.
 
 The overall delinquent rate was 6.06%.
 
-📈 Dashboard Features
+**📈 Dashboard Features**
 
 Revenue and transaction KPI cards.
 
@@ -93,7 +93,7 @@ Customer activation and delinquency tracking.
 
 Interactive filters and visualizations.
 
-💡 Key Learnings
+**💡 Key Learnings**
 
 Through this project, I gained practical experience in:
 
@@ -113,7 +113,7 @@ Analyzing business KPIs and identifying trends.
 
 Presenting data-driven business insights.
 
-🚀 Conclusion
+**🚀 Conclusion**
 
 This project demonstrates how SQL and Power BI can be used together to transform raw credit card customer and transaction data into meaningful business insights.
 
