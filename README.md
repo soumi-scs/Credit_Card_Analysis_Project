@@ -8,17 +8,17 @@ The dashboard provides meaningful insights into revenue, transactions, customer 
 
 **🎯 Project Objectives**
 
-Analyze credit card customer and transaction data.
+-Analyze credit card customer and transaction data.
 
-Monitor weekly revenue and transaction performance.
+-Monitor weekly revenue and transaction performance.
 
-Identify customer spending patterns and demographic trends.
+-Identify customer spending patterns and demographic trends.
 
-Track key business KPIs.
+-Track key business KPIs.
 
-Compare current-week and previous-week performance.
+-Compare current-week and previous-week performance.
 
-Build interactive dashboards for business insights.
+-Build interactive dashboards for business insights.
 
 **🛠️ Tools & Technologies**
 
